@@ -4,11 +4,16 @@
     {
         static void Main(string[] args)
         {
-            // These are declaring variables and giving them values.
-            int favoriteNumber = 7;
-            bool isJumping  =  false;
-            bool isRunning = false;
-            var number = 3.14;
+            // These are declaring variables.
+            int favoriteNumber;
+            double number;
+
+            //These are assigning variables values.
+            favoriteNumber = 7;
+            number = 3.14;
+
+            // These are intializing which is declaring and assigning it a value.
+            bool isJumping = false, isRunning = false;
             double finalGrade = 98.6;
             
             // This is the code that writes things.
